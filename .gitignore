@@ -1,0 +1,3 @@
+.pio/
+logs/
+include/secrets.h
