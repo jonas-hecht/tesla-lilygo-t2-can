@@ -8,7 +8,7 @@ Door IPs are in `src/main.cpp` (`DOORS`);
 
 - LilyGO T-2CAN, standard version (H784, MCP2515). Only the **ESP32-S3 TWAI port** is used
   (TX GPIO7, RX GPIO6). It runs in listen-only mode.
-- It was hard to find a specialized harness so I went with individual wires between the Port B CAN-H, CAN-L and CAN-GND screw terminals of the board and the pins of the socket where the S3XY Commander is connected to (a tesla specific socket called X179)
+- It was hard to find a specialized harness so I went with individual wires between the Port B CAN-H, CAN-L and CAN-GND screw terminals of the board and the pins of the socket where the S3XY Commander is connected to (a tesla specific socket called [X179](https://service.tesla.com/docs/Model3/ElectricalReference/prog-233/connector/x179/))
   - In this socket are three different CAN pairs, the pair in the corner of the GND pin is the correct one (the vehicle CAN, where steering wheel inputs can be read)
 - Both CAN ports of the board have a fixed 120 Ω terminator (RZ1/RZ2). The car's bus is already
   terminated at both ends, so a third terminator brings it from 60 Ω down to about 40 Ω. It is strongly recommended to remove / solder away this additional resistor
